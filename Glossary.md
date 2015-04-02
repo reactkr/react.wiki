@@ -4,6 +4,7 @@ ABC순 입니다!
 - application : 애플리케이션
 - attribute : 어트리뷰트
 - argument : 인자
+- autobind/autobinding : 오토바인드/오토바인딩
 - bubbled : 일어난
 - command-line : 커맨드 라인
 - components : 컴포넌트
